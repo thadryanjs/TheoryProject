@@ -1,0 +1,110 @@
+
+* General
+
+Time:
+  - Months 1-36
+States:
+  - Ordinal 1-5 (disease severity, lower is better)
+Actions:
+  - Treatment A, B
+Transition Probabilities:
+  - Under treatment A (ineffective)
+    - 60% chance of staying the same, 30% of getting 1 step worse, 10% of getting 1 step better
+  - Under treatment B (effective)
+    - 60% chance of staying the same, 10% of getting 1 step worse, 30% of getting 1 step better
+  - For the first state:
+    - there is a 60% chance of staying the same and a 40% chance of going up 1
+  - For the laste state:
+    - there is a 60% chance of staying the same and a 40% chance of going down 1
+Reward:
+  - Expected survival: a random variable from a normal distribution, logged, with disease state subtracted
+
+
+
+* Queue
+
+** ONGOING [#B] Estimates outside low/high range of the VA model
+Some of the middle estimates aren't between the upper and lower ranges. According to the llm, this is because the estimate is a downstream product of the ranges. It's less certain and is "squished" between then and normalized somehow, and is thus not always where it seems like it should be.
+
+*** TODO Estimates outside low/high range of the VA model - make sure this expected (check paper)
+
+** [#A] Fit a conformal mode
+  - Right now just go monovariate
+    - t -> t+1
+    - May have to restructure the data
+    - Time series regression
+    - No inference so the dependence is no problem
+    - Can we do interval based, decision focused-learning
+      - Maybe we can do that in a month
+    - Read Puterman then the paper
+    - Deliverable is an MDP
+    - First visits only
+    - Linear programming as MDP
+      - Interval linear programming has not been done
+*** DONE [#A] Fit a conformal mode - have a multinomial model VAed     :ARCHIVE:
+  DEADLINE: <2025-12-04 Thu> CLOSED: [2025-12-07 Sun 10:55]
+*** TODO [#A] Fit a conformal mode - challenge: preliminary ILP
+- Note taken on [2025-11-20 Thu 05:19] \\
+  This could take another week or more realistically
+*** DONE [#A] Fit a conformal mode - organize data                     :ARCHIVE:
+*** DONE [#A] Fit a conformal mode - script process         :WORK_QUEUE:ARCHIVE:
+  DEADLINE: <2025-11-24 Mon> CLOSED: [2025-11-20 Thu 08:47] SCHEDULED: <2025-11-20>
+*** TODO [#A] Check to coefficient outcomes from the more complete model
+*** DONE [#A] Fit a conformal mode - predict MELD_t+1 | MELD :WORK_QUEUE:ARCHIVE:
+  DEADLINE: <2025-12-02 Tue> CLOSED: [2025-12-04 Thu 05:28]
+
+** TODO [#A] ILP formulation of an MDP
+** TODO [#A] Review the Nikishin implementation and consider re-writing it for understanding
+ SCHEDULED: <2026-05-05 Tue>
+** BACKBURNER [#B] Set up a time with Ben in two weeks                        :ADMIN_QUEUE:
+** DONE [#A] See how negative signs are handled in the original BWC paper
+ SCHEDULED: <2026-03-31 Tue>
+
+** DONE [#A] Answer email about abstract name
+ SCHEDULED: <2026-02-24 Tue>
+** DONE [#B] Find out from Gary: are the rows in chronological order? :WORK_QUEUE:ARCHIVE:
+CLOSED: [2025-12-02 Tue 14:16]
+** TODO [#A] How to get them to add up to 1? (COPEL)
+** TODO [#A] How do we choose between overlapping policies? (COPEL)
+** DONE [#B] Reconfig so raw (all?) data is in scratch :COPEL:ARCHIVE:
+DEADLINE: <2025-12-08 Mon> CLOSED: [2025-12-08 Mon 08:22]
+** TODO [#A] Create probability matrix from combo data :BACK_BURNER:
+** DONE [#B] Make full combo probability dict :ARCHIVE:
+CLOSED: [2026-01-27 Tue 07:43]
+** DONE [#B] Why don't I have a range? :COPEL:ARCHIVE:
+DEADLINE: <2025-12-09 Tue> CLOSED: [2025-12-09 Tue 09:14]
+** TODO [#B] Parse probs not preds :COPEL:
+** ONGOING [#B] Empirical and Theoretical justification
+** ONGOING [#B] Make a fully functioning toy COPEL model
+** DONE [#A] Model Sprint :SPRINT:
+DEADLINE: <2026-02-09 Mon> CLOSED: [2026-02-23 Mon 14:54]
+** DONE [#B] Math marathon
+SCHEDULED: <2026-02-24 Tue>
+** DONE [#B] Get a final plan for the abstract from Wesley
+SCHEDULED: <2026-02-24 Tue>
+** Notes
+** Tese
+ [2026-02-27 Fri 07:16]
+** DONE [#B] Move "outputs" into repo so mds are tracked and make sure .gitignore is robust
+ SCHEDULED: <2026-02-28 Sat>
+** DONE [#B] Merge local and remote repo, tracking tex but not all the other stuff
+ SCHEDULED: <2026-02-28 Sat>
+** DONE [#B] Get probs from Gary's model
+ SCHEDULED: <2026-03-19 Thu> CLOSED: [2026-03-24 Tue 10:16]
+** DONE [#B] Get a working toy running
+ SCHEDULED: <2026-03-18 Wed> CLOSED: [2026-03-24 Tue 10:16]
+** DONE [#B] Write a final 1-2 pager for Wesley to check
+ SCHEDULED: <2026-03-02 Mon>
+** TODO [#B] Conda texlive-core with tlmgr as global tool
+
+
+* Log
+
+2026-03-18: Going to confirm new model works and try to get results into a readable format.
+
+2026-03-17: Housekeeping - needed to simplify. Scripts to archive and clean up. Started conversion to 2 state, 3 action model.
+
+**  2025-11-12 - Chatting with Ben
+- Multitasking DFL (He's implemented it using Wesley as a base)
+- OMD MARL (Multi agent) (He's implemented it as a base)
+- Communication between them

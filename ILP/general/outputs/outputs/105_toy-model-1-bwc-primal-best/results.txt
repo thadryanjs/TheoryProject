@@ -1,0 +1,18 @@
+
+--- Primal LP (Best Case) ---
+Status: OK - Solved Successfully
+Objective Value: 97.700000
+
+Value Function v(s):
+      mild:    98.200000
+    severe:    97.200000
+
+Constraint Slacks (v(s) - r(s,a) - γ Σ p(s'|s,a) v(s')):
+                 prevent       monitor         treat
+      mild      0.000000      4.270000      7.540000
+    severe      7.540000      4.270000      0.000000
+
+Optimal Action per State (smallest slack = binding constraint):
+      mild: prevent    (slack= 0.000000)
+    severe: treat      (slack= 0.000000)
+

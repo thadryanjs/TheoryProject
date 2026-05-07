@@ -1,0 +1,30 @@
+
+--- Primal LP (Worst Case) ---
+Status: OK - Solved Successfully
+Objective Value: 61.803986
+
+Value Function v(s):
+   healthy:    74.919364
+      mild:    65.851436
+  moderate:    65.198263
+       bad:    58.422323
+     worse:    54.382132
+     worst:    52.050400
+
+Constraint Slacks (v(s) - r(s,a) - γ Σ p(s'|s,a) v(s')):
+                 prevent         treat
+   healthy     -0.000000      6.149730
+      mild      0.000000      2.325605
+  moderate      7.157364     -0.000000
+       bad      3.766368      0.000000
+     worse      2.921183      0.000000
+     worst      2.920874      0.000000
+
+Optimal Action per State (smallest slack = binding constraint):
+   healthy: prevent    (slack=-0.000000)
+      mild: prevent    (slack= 0.000000)
+  moderate: treat      (slack=-0.000000)
+       bad: treat      (slack= 0.000000)
+     worse: treat      (slack= 0.000000)
+     worst: treat      (slack= 0.000000)
+

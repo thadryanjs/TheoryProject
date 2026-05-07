@@ -1,0 +1,31 @@
+
+--- Full Version with Inequalities (Worst Case) ---
+Status: OK - Solved Successfully
+Objective Value: 46.666667
+
+Occupancy Measures x(s,a):
+            x(prevent)  x(treat)
+   healthy      1.666667      0.000000
+      mild      1.666667      0.000000
+  moderate      0.000000      1.666667
+       bad      0.000000      1.666667
+     worse      0.000000      1.666667
+     worst      0.000000      1.666667
+
+Decision Variables d(s,a) = x(s,a) / Σ_a x(s,a):
+            d(prevent)  d(treat)
+   healthy      1.000000      0.000000
+      mild      1.000000      0.000000
+  moderate      0.000000      1.000000
+       bad      0.000000      1.000000
+     worse      0.000000      1.000000
+     worst      0.000000      1.000000
+
+Optimal Action per State:
+   healthy: prevent    (x= 1.666667, d= 1.0000)
+      mild: prevent    (x= 1.666667, d= 1.0000)
+  moderate: treat      (x= 1.666667, d= 1.0000)
+       bad: treat      (x= 1.666667, d= 1.0000)
+     worse: treat      (x= 1.666667, d= 1.0000)
+     worst: treat      (x= 1.666667, d= 1.0000)
+

@@ -1,0 +1,10 @@
+* General
+
+* Queue
+
+DONE [#A] Review the Nikishin.md file
+TODO: [#A] Review the Nikishin-summary.md file
+TODO: [#A] Review the Nikishin-translation-notes.md file
+
+* Log
+

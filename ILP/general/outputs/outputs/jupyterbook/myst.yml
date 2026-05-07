@@ -1,0 +1,22 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  author: "Thad"
+  title: "Hello"
+  id: 74a7caeb-8b74-499c-bca4-5b573eeba999
+  # title:
+  # description:
+  # keywords: []
+  # authors: []
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+  toc:
+    - file: 000_starting-theory.md
+    - file: 100_toy-model-1.md
+    - file: readme.md
+
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
+
