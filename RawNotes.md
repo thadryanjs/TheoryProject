@@ -7,7 +7,7 @@
 - Even with perfect likelihood you can have bad "control" ie decisions
     - Go left, go right average to straight ahead which ma be a wall
     - An outcome that occurs 99 percent of the time so the model just says "yes" every time
-- In OMD we go straight to the source: the decision.
+- In OMD we optimize **expected return directly** instead of prediction accuracy.
 
 ## Bellman Optimality Operator
 
