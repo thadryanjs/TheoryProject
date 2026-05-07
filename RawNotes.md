@@ -45,9 +45,9 @@
 - Instead of calculating the solution, we might observe how changes in the input affect the output (numerical differentiation).
     - This involves re-solving the problem for each input change.
     - IFT allows for more efficient estimation of what that would tell us.
-        - It doesn't watch for changes in Q*
+        - It doesn't re-solve for Q* at each θ
         - It leverages the fact that F(θ, Q*) = 0 always holds
-        - This gives us a formula for dQ*/dθ using only ∂F/∂θ and ∂F/∂Q
+        - This gives us a formula for dQ*/dθ using only local derivatives ∂F/∂θ and ∂F/∂Q at the current point
     - This is done by linear approximation.
         - This is like drawing a polygon around an output space like N64 graphics for calculus.
     - It acts on the theta and Q in the loop, not the global outer ones - if it was easy to do we wouldn't need this algorithm.
