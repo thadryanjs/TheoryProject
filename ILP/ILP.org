@@ -21,14 +21,14 @@ Reward:
 
 
 
-* Queue
+** Queue
 
-** ONGOING [#B] Estimates outside low/high range of the VA model
+*** SECONDARY [#B] Estimates outside low/high range of the VA model
 Some of the middle estimates aren't between the upper and lower ranges. According to the llm, this is because the estimate is a downstream product of the ranges. It's less certain and is "squished" between then and normalized somehow, and is thus not always where it seems like it should be.
 
-*** TODO Estimates outside low/high range of the VA model - make sure this expected (check paper)
+**** TODO Estimates outside low/high range of the VA model - make sure this expected (check paper)
 
-** [#A] Fit a conformal mode
+*** [#A] Fit a conformal mode
   - Right now just go monovariate
     - t -> t+1
     - May have to restructure the data
@@ -41,61 +41,61 @@ Some of the middle estimates aren't between the upper and lower ranges. Accordin
     - First visits only
     - Linear programming as MDP
       - Interval linear programming has not been done
-*** DONE [#A] Fit a conformal mode - have a multinomial model VAed     :ARCHIVE:
+**** DONE [#A] Fit a conformal mode - have a multinomial model VAed :     :archive:
   DEADLINE: <2025-12-04 Thu> CLOSED: [2025-12-07 Sun 10:55]
-*** TODO [#A] Fit a conformal mode - challenge: preliminary ILP
+**** TODO [#A] Fit a conformal mode - challenge: preliminary ILP
 - Note taken on [2025-11-20 Thu 05:19] \\
   This could take another week or more realistically
-*** DONE [#A] Fit a conformal mode - organize data                     :ARCHIVE:
-*** DONE [#A] Fit a conformal mode - script process         :WORK_QUEUE:ARCHIVE:
+**** DONE [#A] Fit a conformal mode - organize data :                     :archive:
+**** DONE [#A] Fit a conformal mode - script process :         :work_queue:archive:
   DEADLINE: <2025-11-24 Mon> CLOSED: [2025-11-20 Thu 08:47] SCHEDULED: <2025-11-20>
-*** TODO [#A] Check to coefficient outcomes from the more complete model
-*** DONE [#A] Fit a conformal mode - predict MELD_t+1 | MELD :WORK_QUEUE:ARCHIVE:
+**** TODO [#A] Check to coefficient outcomes from the more complete model
+**** DONE [#A] Fit a conformal mode - predict MELD_t+1 | MELD : :work_queue:archive:
   DEADLINE: <2025-12-02 Tue> CLOSED: [2025-12-04 Thu 05:28]
 
-** TODO [#A] ILP formulation of an MDP
-** TODO [#A] Review the Nikishin implementation and consider re-writing it for understanding
+*** TODO [#A] ILP formulation of an MDP
+*** CANCELLED [#A] Review the Nikishin implementation and consider re-writing it for understanding
  SCHEDULED: <2026-05-05 Tue>
-** BACKBURNER [#B] Set up a time with Ben in two weeks                        :ADMIN_QUEUE:
-** DONE [#A] See how negative signs are handled in the original BWC paper
+*** BACKBURNER [#B] Set up a time with Ben in two weeks :                        :admin_queue:
+*** DONE [#A] See how negative signs are handled in the original BWC paper
  SCHEDULED: <2026-03-31 Tue>
 
-** DONE [#A] Answer email about abstract name
+*** DONE [#A] Answer email about abstract name
  SCHEDULED: <2026-02-24 Tue>
-** DONE [#B] Find out from Gary: are the rows in chronological order? :WORK_QUEUE:ARCHIVE:
+*** DONE [#B] Find out from Gary: are the rows in chronological order? : :work_queue:archive:
 CLOSED: [2025-12-02 Tue 14:16]
-** TODO [#A] How to get them to add up to 1? (COPEL)
-** TODO [#A] How do we choose between overlapping policies? (COPEL)
-** DONE [#B] Reconfig so raw (all?) data is in scratch :COPEL:ARCHIVE:
+*** TODO [#A] How to get them to add up to 1? (COPEL)
+*** TODO [#A] How do we choose between overlapping policies? (COPEL)
+*** DONE [#B] Reconfig so raw (all?) data is in scratch : :copel:archive:
 DEADLINE: <2025-12-08 Mon> CLOSED: [2025-12-08 Mon 08:22]
-** TODO [#A] Create probability matrix from combo data :BACK_BURNER:
-** DONE [#B] Make full combo probability dict :ARCHIVE:
+*** TODO [#A] Create probability matrix from combo data : :back_burner:
+*** DONE [#B] Make full combo probability dict : :archive:
 CLOSED: [2026-01-27 Tue 07:43]
-** DONE [#B] Why don't I have a range? :COPEL:ARCHIVE:
+*** DONE [#B] Why don't I have a range? : :copel:archive:
 DEADLINE: <2025-12-09 Tue> CLOSED: [2025-12-09 Tue 09:14]
-** TODO [#B] Parse probs not preds :COPEL:
-** ONGOING [#B] Empirical and Theoretical justification
-** ONGOING [#B] Make a fully functioning toy COPEL model
-** DONE [#A] Model Sprint :SPRINT:
+*** TODO [#B] Parse probs not preds : :copel:
+*** CANCELLED [#B] Empirical and Theoretical justification
+*** CANCELLED [#B] Make a fully functioning toy COPEL model
+*** DONE [#A] Model Sprint : :sprint:
 DEADLINE: <2026-02-09 Mon> CLOSED: [2026-02-23 Mon 14:54]
-** DONE [#B] Math marathon
+*** DONE [#B] Math marathon
 SCHEDULED: <2026-02-24 Tue>
-** DONE [#B] Get a final plan for the abstract from Wesley
+*** DONE [#B] Get a final plan for the abstract from Wesley
 SCHEDULED: <2026-02-24 Tue>
-** Notes
-** Tese
+*** Notes
+*** Tese
  [2026-02-27 Fri 07:16]
-** DONE [#B] Move "outputs" into repo so mds are tracked and make sure .gitignore is robust
+*** DONE [#B] Move "outputs" into repo so mds are tracked and make sure .gitignore is robust
  SCHEDULED: <2026-02-28 Sat>
-** DONE [#B] Merge local and remote repo, tracking tex but not all the other stuff
+*** DONE [#B] Merge local and remote repo, tracking tex but not all the other stuff
  SCHEDULED: <2026-02-28 Sat>
-** DONE [#B] Get probs from Gary's model
+*** DONE [#B] Get probs from Gary's model
  SCHEDULED: <2026-03-19 Thu> CLOSED: [2026-03-24 Tue 10:16]
-** DONE [#B] Get a working toy running
+*** DONE [#B] Get a working toy running
  SCHEDULED: <2026-03-18 Wed> CLOSED: [2026-03-24 Tue 10:16]
-** DONE [#B] Write a final 1-2 pager for Wesley to check
+*** DONE [#B] Write a final 1-2 pager for Wesley to check
  SCHEDULED: <2026-03-02 Mon>
-** TODO [#B] Conda texlive-core with tlmgr as global tool
+*** TODO [#B] Conda texlive-core with tlmgr as global tool
 
 
 * Log

@@ -1,9 +1,28 @@
 * General
 
+Papers:
+
+The plaintext is here:
+
+[[file: ~/WorkVault/Areas/MachineLearning/DecisionFocusedLearning/Nikishin/debug/intermediate/text/plaintext.txt]]
+[[file: ~/WorkVault/Areas/MachineLearning/IntervalLinearProgramming/Mishmast/debug/intermediate/text/plaintext.txt]]
+[[file: ~/WorkVault/Areas/MachineLearning/ConformalPrediction/Foffano/debug/intermediate/text/plaintext.txt]]
+
+Note that the folder with the name of author also includes a summary and pngs of math equations.
+
 * Review
 
-* Queue
+** Queue
 
+*** PRIMARY [#A] Write up a manuscript for our ILP work
+**** BLOCKED [#A] Research length and format reqs (waiting to hear back from Wesley)
+**** PRIMARY [#A] Review the ILP review paper to make sure my understanding is fully developed
+**** PRIMARY [#A] Make sure I understand Wesley's formulation perfectly
+**** PRIMARY [#A] Finalize an implementation
+*** TODO [#A] Implement OMD with emperical Q monitoring
+ SCHEDULED: <2026-05-20 Wed>
+**** TODO [#A] Implement standard OMD
+ SCHEDULED: <2026-05-20 Wed>
 * Log
 
 
