@@ -11,6 +11,7 @@
 !**/*.yml
 !**/*.toml
 !**/*.lock
+!**/*.org
 !.gitignore
 
 # pixi environments

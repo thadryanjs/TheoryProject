@@ -15,12 +15,12 @@ Note that the folder with the name of author also includes a summary and pngs of
 ** Queue
 
 *** PRIMARY [#A] Write up a manuscript for our ILP work
-**** BLOCKED [#A] Research length and format reqs (waiting to hear back from Wesley)
+**** DONE [#A] Research length and format reqs (waiting to hear back from Wesley)
 **** PRIMARY [#A] Review the ILP review paper to make sure my understanding is fully developed
 **** PRIMARY [#A] Make sure I understand Wesley's formulation perfectly
 **** PRIMARY [#A] Finalize an implementation
 *** TODO [#A] Implement OMD with emperical Q monitoring
- SCHEDULED: <2026-05-20 Wed>
+ SCHEDULED: <2026-05-26 Tue> DEADLINE <2026-06-01 Mon>
 **** TODO [#A] Implement standard OMD
  SCHEDULED: <2026-05-20 Wed>
 * Log
