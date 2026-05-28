@@ -1,0 +1,9 @@
+[submodule "COPE/code"]
+	path = COPE/code
+	url = git@github.com:thadryanjs/COPE.git
+[submodule "ILP/code"]
+	path = ILP/code
+	url = git@github.com:thadryanjs/ILP.git
+[submodule "OMD/code"]
+	path = OMD/code
+	url = git@github.com:thadryanjs/OMD.git
