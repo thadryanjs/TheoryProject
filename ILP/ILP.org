@@ -98,6 +98,8 @@ SCHEDULED: <2026-02-24 Tue>
 *** TODO [#B] Conda texlive-core with tlmgr as global tool
 
 
+*** PRIMARY [#A] Finish new ILP formulation
+ SCHEDULED: <2026-06-24 Wed>
 * Log
 
 2026-03-18: Going to confirm new model works and try to get results into a readable format.
